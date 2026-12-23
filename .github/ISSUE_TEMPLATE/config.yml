@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Get access or a quote
+    url: https://fluxcs.app/pricing
+    about: Tell us about your tournament.
+  - name: Support and chat
+    url: https://discord.fluxcs.app/
+    about: The fastest way to reach us. Never post server addresses or passwords in a public issue.

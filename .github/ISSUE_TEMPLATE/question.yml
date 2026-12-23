@@ -1,0 +1,12 @@
+name: Question or idea
+description: Ask something about Flux or suggest a feature
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please don't post server addresses, RCON passwords or other private details.
+  - type: textarea
+    id: text
+    attributes:
+      label: Your question or idea
+    validations:
+      required: true
